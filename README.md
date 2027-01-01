@@ -28,10 +28,6 @@
 
 Настройки лежат в `GTAVBetter.json` в папке игры. После изменений перезапустите игру.
 
-## Исходники
-
-`Mod/` (C++17, MinGW-w64), `Installer/` (C#, .NET Framework 4.8), `Tests/`.
-
 ## Лицензия и благодарности
 
 [GPL-3.0](LICENSE) с [разрешением на связь со Script Hook V](LICENSE-EXCEPTION.md).
